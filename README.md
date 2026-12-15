@@ -402,6 +402,6 @@ If you use this code or build on this work, please cite the thesis:
   school = {[IUBH]},
   year   = {[2026]},
   type   = {Master's thesis},
-  url    = {[https://github.com/BhavyaY-22/prompt-injection-rag](https://github.com/BhavyaY-22/prompt-injection-rag)}
+  url    = {https://github.com/BhavyaY-22/prompt-injection-rag}
 }
 ```
