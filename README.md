@@ -383,11 +383,11 @@ pytest tests -v
 
 ## Author
 
-**[Your Name]**
-Master's thesis, [Degree Programme], [University Name], [Year]
-Supervisor: [Supervisor Name]
+**Bhavyasri Yellapragada**
+Master's thesis, MSc. Computer Science, International University of Applied Sciences, 2026
+Supervisor: Dr. Rachel John Robinson
 
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: [@BhavyaY-22](https://github.com/BhavyaY-22)
 
 ---
 
