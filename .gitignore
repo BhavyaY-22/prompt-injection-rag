@@ -1,0 +1,39 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ── Environments ──────────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ── Editors / OS ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Experiment tracking ───────────────────────────────────────────────────────
+mlruns/
+
+# ── Archives ──────────────────────────────────────────────────────────────────
+*.zip
+
+# ── Large / regenerable artefacts ─────────────────────────────────────────────
+# Dataset splits (~95 MB) — regenerate with `python -m data.loaders.splitter`
+data/processed/splits/*.csv
+
+# FAISS index — regenerate with `python -m src.storage_retrieval.build_index`
+data/processed/index/
+
+# Trained model weights (up to 256 MB — over GitHub's 100 MB file limit).
+# Small result files (metrics, confusion matrices, best params, tokenizers)
+# are kept so results are reviewable without retraining.
+data/processed/models/*.pt
+data/processed/models/*.pkl
+data/processed/models/**/*.safetensors
+data/processed/models/**/*.bin

@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "temperature": 0.05,
+  "lr": 0.0002,
+  "epochs": 10,
+  "best_val_f1": 0.9010105323421258,
+  "seed": 42,
+  "base_model": "bilstm.pt"
+}

@@ -1,0 +1,43 @@
+{
+  "model": "tfidf_lr",
+  "split": "test",
+  "accuracy": 0.9873,
+  "macro_f1": 0.9858,
+  "weighted_f1": 0.9873,
+  "fpr_benign": 0.0251,
+  "per_class": {
+    "benign": {
+      "f1": 0.9856,
+      "precision": 0.9966,
+      "recall": 0.9749
+    },
+    "indirect": {
+      "f1": 0.9905,
+      "precision": 0.9814,
+      "recall": 0.9998
+    },
+    "direct": {
+      "f1": 0.9813,
+      "precision": 0.9757,
+      "recall": 0.987
+    }
+  },
+  "confusion_matrix": [
+    [
+      5004,
+      97,
+      32
+    ],
+    [
+      1,
+      5173,
+      0
+    ],
+    [
+      16,
+      1,
+      1287
+    ]
+  ],
+  "latency_ms_per_example": 0.3548
+}

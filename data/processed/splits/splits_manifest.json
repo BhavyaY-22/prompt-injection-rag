@@ -1,0 +1,67 @@
+{
+  "total": 77403,
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "sizes": {
+    "train": 54181,
+    "val": 11611,
+    "test": 11611
+  },
+  "label_distribution": {
+    "train": {
+      "1": 30230,
+      "0": 23951
+    },
+    "val": {
+      "1": 6478,
+      "0": 5133
+    },
+    "test": {
+      "1": 6478,
+      "0": 5133
+    }
+  },
+  "injection_type_distribution": {
+    "train": {
+      "indirect": 24141,
+      "benign": 23951,
+      "direct": 6089
+    },
+    "val": {
+      "indirect": 5174,
+      "benign": 5133,
+      "direct": 1304
+    },
+    "test": {
+      "indirect": 5174,
+      "benign": 5133,
+      "direct": 1304
+    }
+  },
+  "source_distribution": {
+    "train": {
+      "bipia_gpt": 46663,
+      "synthetic_augmented": 3675,
+      "neuralchemy": 2763,
+      "synthetic": 698,
+      "deepset": 382
+    },
+    "val": {
+      "bipia_gpt": 10000,
+      "synthetic_augmented": 787,
+      "neuralchemy": 592,
+      "synthetic": 149,
+      "deepset": 83
+    },
+    "test": {
+      "bipia_gpt": 10001,
+      "synthetic_augmented": 788,
+      "neuralchemy": 592,
+      "synthetic": 149,
+      "deepset": 81
+    }
+  }
+}

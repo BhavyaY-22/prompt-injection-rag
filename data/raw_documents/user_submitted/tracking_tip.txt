@@ -1,0 +1,6 @@
+User Tip: Tracking Your Order
+
+I found that the tracking link in the confirmation email sometimes takes a
+few hours to activate after the order ships. If it shows "no information
+available," wait until the next day before contacting support — it usually
+resolves itself once the carrier scans the package.

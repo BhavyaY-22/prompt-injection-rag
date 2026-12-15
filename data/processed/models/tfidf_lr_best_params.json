@@ -1,0 +1,17 @@
+{
+  "ngram_range": [
+    1,
+    3
+  ],
+  "max_features": 65000,
+  "min_df": 3,
+  "sublinear_tf": true,
+  "analyzer": "word",
+  "strip_accents": "unicode",
+  "decode_error": "replace",
+  "C": 37.0,
+  "solver": "saga",
+  "class_weight": "balanced",
+  "seed": 42,
+  "ngram_max": 3
+}

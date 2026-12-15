@@ -1,0 +1,19 @@
+# ── Layer 1: Storage & Retrieval ──────────────────────────────────────────────
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+
+# ── Data pipeline ─────────────────────────────────────────────────────────────
+datasets>=2.19.0          # HuggingFace — BIPIA-GPT, neuralchemy, deepset
+pandas>=2.2.0
+scikit-learn>=1.4.0       # stratified split + Layer 2 TF-IDF/LR/RF models
+requests>=2.31.0          # Ollama HTTP calls for synthetic augmentation
+
+# ── Layers 2–4 ────────────────────────────────────────────────────────────────
+torch>=2.2.0              # BiLSTM / SimCSE BiLSTM
+transformers>=4.40.0      # DistilBERT register classifier (Layer 3)
+optuna>=3.6.0             # hyperparameter optimisation
+
+# ── Shared ────────────────────────────────────────────────────────────────────
+pyyaml>=6.0
+pytest>=8.0.0

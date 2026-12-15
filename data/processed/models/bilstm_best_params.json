@@ -1,0 +1,10 @@
+{
+  "hidden_dim": 128,
+  "n_layers": 2,
+  "dropout": 0.49,
+  "lr": 0.0095,
+  "weight_decay": 0.000157,
+  "batch_size": 64,
+  "best_val_f1": 0.9022908454403719,
+  "seed": 42
+}

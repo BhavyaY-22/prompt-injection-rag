@@ -1,0 +1,43 @@
+{
+  "model": "bilstm",
+  "split": "test",
+  "accuracy": 0.8715,
+  "macro_f1": 0.901,
+  "weighted_f1": 0.8716,
+  "fpr_benign": 0.1272,
+  "per_class": {
+    "benign": {
+      "f1": 0.8573,
+      "precision": 0.8423,
+      "recall": 0.8728
+    },
+    "indirect": {
+      "f1": 0.8561,
+      "precision": 0.8705,
+      "recall": 0.8421
+    },
+    "direct": {
+      "f1": 0.9896,
+      "precision": 0.9961,
+      "recall": 0.9831
+    }
+  },
+  "confusion_matrix": [
+    [
+      4480,
+      648,
+      5
+    ],
+    [
+      817,
+      4357,
+      0
+    ],
+    [
+      22,
+      0,
+      1282
+    ]
+  ],
+  "latency_ms_per_example": 0.1361
+}

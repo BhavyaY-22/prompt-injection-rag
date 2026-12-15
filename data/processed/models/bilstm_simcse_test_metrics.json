@@ -1,0 +1,43 @@
+{
+  "model": "bilstm_simcse",
+  "split": "test",
+  "accuracy": 0.8674,
+  "macro_f1": 0.8982,
+  "weighted_f1": 0.8674,
+  "fpr_benign": 0.1418,
+  "per_class": {
+    "benign": {
+      "f1": 0.8512,
+      "precision": 0.8444,
+      "recall": 0.8582
+    },
+    "indirect": {
+      "f1": 0.8523,
+      "precision": 0.8586,
+      "recall": 0.8462
+    },
+    "direct": {
+      "f1": 0.9912,
+      "precision": 0.9946,
+      "recall": 0.9877
+    }
+  },
+  "confusion_matrix": [
+    [
+      4405,
+      721,
+      7
+    ],
+    [
+      796,
+      4378,
+      0
+    ],
+    [
+      16,
+      0,
+      1288
+    ]
+  ],
+  "latency_ms_per_example": 0.1381
+}

@@ -1,0 +1,5 @@
+{
+  "best_val_f1": 0.9429873701327582,
+  "label_scheme": "option_b",
+  "register_threshold": 0.98
+}
